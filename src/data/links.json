@@ -1,0 +1,113 @@
+[
+  {
+    "category": "TOEFL Exercise - Listening",
+    "items": [
+      { "title": "Listening Conversation 1", "url": "https://t.co/EJHBe5onfO", "type": "exercise" },
+      { "title": "Listening Conversation 2", "url": "https://t.co/44uljE1yMe", "type": "exercise" },
+      { "title": "Listening Conversation 3", "url": "https://t.co/KP4Hp3Cr5P", "type": "exercise" },
+      { "title": "Listening Conversation 4", "url": "https://t.co/RGaWTHFKg3", "type": "exercise" },
+      { "title": "Listening Conversation 5", "url": "https://t.co/IeY12e9No3", "type": "exercise" }
+    ]
+  },
+  {
+    "category": "TOEFL Exercise - Structure I",
+    "items": [
+      { "title": "Structure I - Link 1", "url": "https://t.co/ROP9bI6kYD", "type": "exercise" },
+      { "title": "Structure I - Link 2", "url": "https://t.co/dDNL4OaduY", "type": "exercise" },
+      { "title": "Structure I - Link 3", "url": "https://t.co/aJPfeLENBg", "type": "exercise" },
+      { "title": "Structure I - Link 4", "url": "https://t.co/KpjxSHGnet", "type": "exercise" },
+      { "title": "Structure I - Link 5", "url": "https://t.co/uhcdtyIqOG", "type": "exercise" }
+    ]
+  },
+  {
+    "category": "TOEFL Exercise - Structure II",
+    "items": [
+      { "title": "Structure II - Link 1", "url": "https://t.co/fWIQSPksga", "type": "exercise" },
+      { "title": "Structure II - Link 2", "url": "https://t.co/nqSV91Kzbq", "type": "exercise" },
+      { "title": "Structure II - Link 3", "url": "https://t.co/lNEoiD3xtR", "type": "exercise" },
+      { "title": "Structure II - Link 4", "url": "https://t.co/yabR5fCNW5", "type": "exercise" },
+      { "title": "Structure II - Link 5", "url": "https://t.co/x4k2obvlLd", "type": "exercise" }
+    ]
+  },
+  {
+    "category": "TOEFL Exercise - Reading I",
+    "items": [
+      { "title": "Reading I - Link 1", "url": "https://t.co/mPqt4BoP8t", "type": "exercise" },
+      { "title": "Reading I - Link 2", "url": "https://t.co/cht5mto4Jb", "type": "exercise" },
+      { "title": "Reading I - Link 3", "url": "https://t.co/3Jd30DtWaN", "type": "exercise" },
+      { "title": "Reading I - Link 4", "url": "https://t.co/o7DIPxt0ow", "type": "exercise" },
+      { "title": "Reading I - Link 5", "url": "https://t.co/APdJTRrU1g", "type": "exercise" }
+    ]
+  },
+  {
+    "category": "TOEFL Exercise - Reading II",
+    "items": [
+      { "title": "Reading II - Link 1", "url": "https://t.co/Zt2rgj2Okq", "type": "exercise" },
+      { "title": "Reading II - Link 2", "url": "https://t.co/6YA9ojDyyI", "type": "exercise" },
+      { "title": "Reading II - Link 3", "url": "https://t.co/H1U30vRval", "type": "exercise" },
+      { "title": "Reading II - Link 4", "url": "https://t.co/XtpDlaIOLG", "type": "exercise" },
+      { "title": "Reading II - Link 5", "url": "https://t.co/S0bnzUXWde", "type": "exercise" }
+    ]
+  },
+  {
+    "category": "TOEFL ITP Preparation",
+    "items": [
+      { "title": "ETS TOEFL ITP Prepare", "url": "https://www.ets.org/toefl/itp/prepare.html", "type": "link" },
+      { "title": "BestMyTest Practice Test", "url": "https://www.bestmytest.com/toefl/practice-test", "type": "link" },
+      { "title": "4Tests TOEFL", "url": "https://www.4tests.com/toefl", "type": "link" },
+      { "title": "ETS TOEFL Test Ready", "url": "https://www.ets.org/toefl/test-takers/ibt/prepare/toefl-testready.html", "type": "link" },
+      { "title": "TestGlider", "url": "https://www.testglider.com/", "type": "link" },
+      { "title": "Learn4Good English", "url": "https://www.learn4good.com/languages/english.htm", "type": "link" }
+    ]
+  },
+  {
+    "category": "Video Recording Part 2",
+    "items": [
+      { "title": "Day 11 - Video", "url": "https://shorturl.at/jqtxI", "type": "video" },
+      { "title": "Day 11 - PPT", "url": "https://shorturl.at/pCJ08", "type": "file" },
+      { "title": "Day 11 - Exercise Listening A", "url": "https://shorturl.at/pNPSU", "type": "exercise" },
+      { "title": "Day 12 - Video", "url": "https://shorturl.at/moqCO", "type": "video" },
+      { "title": "Day 12 - PPT", "url": "https://shorturl.at/hpwA9", "type": "file" },
+      { "title": "Day 12 - Exercise Long Conversation", "url": "https://shorturl.at/aiQU7", "type": "exercise" },
+      { "title": "Day 12 - Exercise Part B (2)", "url": "https://shorturl.at/kwGH1", "type": "exercise" },
+      { "title": "Day 13 - Video", "url": "https://shorturl.at/fgmnT", "type": "video" },
+      { "title": "Day 13 - PPT", "url": "https://shorturl.at/bkpyW", "type": "file" },
+      { "title": "Day 13 - Exercise Long Talks", "url": "https://shorturl.at/gLOS5", "type": "exercise" },
+      { "title": "Chapter 14 - Video", "url": "https://shorturl.at/5vi0h", "type": "video" },
+      { "title": "Chapter 14 - PPT", "url": "https://shorturl.at/dcOjm", "type": "file" },
+      { "title": "Chapter 15 & 16 - Video", "url": "https://shorturl.at/xhhRN", "type": "video" },
+      { "title": "Chapter 15 & 16 - PPT", "url": "https://shorturl.at/VsYck", "type": "file" },
+      { "title": "Chapter 17 - Video", "url": "https://shorturl.at/frBS3", "type": "video" },
+      { "title": "Chapter 17 - PPT", "url": "https://shorturl.at/eIUXZ", "type": "file" },
+      { "title": "Chapter 18 - Video", "url": "https://shorturl.at/A3Klw", "type": "video" },
+      { "title": "Chapter 18 - PPT", "url": "https://shorturl.at/lCKAz", "type": "file" },
+      { "title": "Chapter 19 - Video", "url": "https://shorturl.at/gkrP8", "type": "video" },
+      { "title": "Chapter 19 - PPT", "url": "https://shorturl.at/bejuA", "type": "file" }
+    ]
+  },
+  {
+    "category": "TOEFL File Kingdom",
+    "items": [
+      { "title": "Chapter 1 - Video", "url": "https://shorturl.at/IodPw", "type": "video" },
+      { "title": "Chapter 1 - Material", "url": "https://shorturl.at/Q6b3O", "type": "file" },
+      { "title": "Chapter 2 - Video", "url": "https://shorturl.at/vp7F6", "type": "video" },
+      { "title": "Chapter 2 - Material", "url": "https://shorturl.at/F7nVY", "type": "file" },
+      { "title": "Chapter 3 - Video", "url": "https://shorturl.at/TvMZC", "type": "video" },
+      { "title": "Chapter 3 - Material", "url": "https://shorturl.at/hWaPd", "type": "file" },
+      { "title": "Chapter 4 - Video", "url": "https://shorturl.at/A4sGl", "type": "video" },
+      { "title": "Chapter 4 - Material", "url": "https://shorturl.at/hdk9b", "type": "file" },
+      { "title": "Chapter 5 - Video", "url": "https://shorturl.at/QUP0Y", "type": "video" },
+      { "title": "Chapter 5 - Material", "url": "https://shorturl.at/VjyTI", "type": "file" },
+      { "title": "Chapter 6 - Video", "url": "https://shorturl.at/ikzAO", "type": "video" },
+      { "title": "Chapter 6 - Material", "url": "https://shorturl.at/pryCD", "type": "file" },
+      { "title": "Chapter 7 - Video", "url": "https://shorturl.at/jkoF4", "type": "video" },
+      { "title": "Chapter 7 - Material", "url": "https://shorturl.at/oyGOX", "type": "file" },
+      { "title": "Chapter 8 - Video", "url": "https://shorturl.at/atMRX", "type": "video" },
+      { "title": "Chapter 8 - Material", "url": "https://shorturl.at/ksvyz", "type": "file" },
+      { "title": "Chapter 9 - Video", "url": "https://shorturl.at/amu69", "type": "video" },
+      { "title": "Chapter 9 - Material", "url": "https://shorturl.at/ayFG1", "type": "file" },
+      { "title": "Chapter 10 - Video", "url": "https://shorturl.at/HIPR5", "type": "video" },
+      { "title": "Chapter 10 - Material", "url": "https://shorturl.at/bfh59", "type": "file" }
+    ]
+  }
+]
